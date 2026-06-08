@@ -1,0 +1,8 @@
+Amazon Elastic Compute Cloud (EC2) is AWS's scalable virtual server platform that enables organizations to provision and manage computing resources on demand. It allows users to launch virtual machines (Called EC@ instances), scale capacity up and down as needed, and pay only for the resources they use.
+Organizations use Amazon EC2 (Elastic Compute Cloud) because it provides scalable, on-demand computing resources without the need to buy and maintain physical servers
+General Purpose - its purpose is balanced compute, memory, and networking resources. Examples:t3.micro,t4g.micro,m7i.large. Compute Optimized Designed for CPU-intensive applications. Memory Optimized is for Large RAM capacity, used for in-memory databases,caching, and real-time analytics. Storage Optimized is used in high I/O performance and local SSD storage, it is suitable for NoSQL databases and data warehousing. Accelarated Computing it equipped with GPUs or AI accelerators, used for mchine learning training,inference, video rendiring and  graphics.
+A Security Group in Amazon EC2 is a virtual firewall that controls traffic to and from an EC2 instance.Inbound Rules Control incoming traffic to the EC2 instance.Outbound Rules Control traffic leaving the EC2 instance.
+<img width="2560" height="1137" alt="image" src="https://github.com/user-attachments/assets/30cdd12e-69bb-44f1-8b0e-224369c4609c" />
+<img width="2560" height="1046" alt="image" src="https://github.com/user-attachments/assets/11457fd8-5936-4933-a76e-42a5b322129f" />
+<img width="2560" height="1147" alt="image" src="https://github.com/user-attachments/assets/e2ec2242-2c04-4969-a6e8-4c4168a8cea5" />
+
